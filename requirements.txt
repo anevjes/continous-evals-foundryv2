@@ -1,0 +1,6 @@
+azure-ai-projects
+azure-identity
+azure-monitor-query
+azure-ai-evaluation
+pandas
+python-dotenv
